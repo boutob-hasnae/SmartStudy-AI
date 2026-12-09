@@ -129,9 +129,9 @@ Chaque membre de l'équipe est responsable des tâches qui lui sont attribuées.
 
 | Membre | Responsabilité |
 |---|---|
-| Bounail Lamiaa | Développement de l'écran Accueil |
+| Akachar Ghizlan | Développement de l'écran Accueil |
 | Abdelkhalqui Soukayna | Développement de l'écran Mes modules |
-| Akachar Ghizlan | Développement de l'écran Ajouter / Modifier un module |
+| Bounail Lamiaa | Développement de l'écran Ajouter / Modifier un module |
 | Lachaal Amal | Développement de l'écran Planning et gestion des séances |
 | Boutob Hasnae | Développement de l'écran Recommandations et calcul des priorités |
 
