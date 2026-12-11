@@ -70,8 +70,10 @@ Les modules ayant les scores les plus élevés sont considérés comme prioritai
 lib/
 ├── main.dart
 ├── models/
+│   ├── priority_result.dart
 │   ├── study_module.dart
 │   └── study_session.dart
+│
 ├── screens/
 │   ├── home_screen.dart
 │   ├── modules_screen.dart
